@@ -1,0 +1,11 @@
+mysite/
+  index.html
+  about.html
+  services.html
+  gallery.html
+  blog.html
+  resources.html
+  contact.html
+  css/
+    style.css
+  README.md
